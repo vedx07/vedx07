@@ -68,14 +68,6 @@ I believe great software should be:
 
 ---
 
-## 🐱 Developer Mood (Most Days)
-
-<p align="center">
-  <img src="https://media.giphy.com/media/mlvseq9yvZhba/giphy.gif" width="250"/>
-</p>
-
----
-
 ## 📫 Let’s Connect
 
 <p align="center">
