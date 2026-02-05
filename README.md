@@ -4,7 +4,7 @@
 </h1>
 
 <h3 align="center">
-  🚀 Full Stack Developer | MERN Stack | Problem Solver
+   WEB Developer | Problem Solver
 </h3>
 
 <p align="center">
@@ -20,13 +20,14 @@
 
 ---
 
-## 🌟 About Me
+## About Me
 
-💡 I’m a **Full Stack Developer** who loves building **meaningful, scalable software**.  
-From crafting **clean user interfaces** to designing **robust backend systems**, I enjoy the entire development lifecycle — including the late-night debugging sessions 😄
+I'm B.Tech undergraduate at NIT Trichy (ICE) with a strong focus on web development and software engineering.
 
-I believe great software should be:
-> **Clean • Scalable • Performant • Purpose-driven**
+I enjoy creating well-structured, scalable web solutions while continuously strengthening my algorithmic thinking and problem-solving skills through project-based learning and consistent DSA practice.
+
+Currently seeking projects, internships, and opportunities in web development and software roles, and always excited to collaborate and learn.
+>  "The only person I need to compare myself to is my yesterday self." – Allison Sue.
 
 ### 🧩 A bit more about me:
 - 💻 MERN Stack Developer (MongoDB, Express, React, Node.js)
